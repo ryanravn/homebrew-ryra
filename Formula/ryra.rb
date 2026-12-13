@@ -1,21 +1,21 @@
 class Ryra < Formula
   desc "Manage machines, secrets, deployments and agent workspaces"
   homepage "https://ryra.com"
-  version "0.1.130"
+  version "0.1.131"
   # Proprietary software. Copyright (c) Erlend Ravn Ryan. All rights reserved.
   on_macos do
     depends_on arch: :arm64
-    url "https://pkg.ryra.com/bin/ryra-0.1.130-aarch64-apple-darwin.tar.gz"
-    sha256 "4eeb4ac27350021fb232a33966dbf859a3421206f5b77d00125e4b22f80c378e"
+    url "https://pkg.ryra.com/bin/ryra-0.1.131-aarch64-apple-darwin.tar.gz"
+    sha256 "8f604f0c754242c62382e3e262a8611e79b902e7fff6ba4f87b77e2b4324dc9c"
   end
   on_linux do
     on_arm do
-      url "https://pkg.ryra.com/bin/ryra-0.1.130-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dc3f793307edc82fa97a7e56f8a5b4de2abc993a250b67fc6455c0fd317408fb"
+      url "https://pkg.ryra.com/bin/ryra-0.1.131-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e18779d5a8abbf24a33eb6aaf8e9ecb2c7ec992784a3d18a506d0052360dcc07"
     end
     on_intel do
-      url "https://pkg.ryra.com/bin/ryra-0.1.130-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8b64b6de32925079ac775ac739467dff8679880f4374e06ac4a0130db7c83820"
+      url "https://pkg.ryra.com/bin/ryra-0.1.131-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5f7eeb1d26cd64f719d6bb3bb692bae840db2648fb2c0a05570357e8c8dd5648"
     end
   end
   def install
